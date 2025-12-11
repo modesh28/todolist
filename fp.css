@@ -1,0 +1,87 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  height: 100vh;
+  padding-top: 50px;
+  background-color: #f2f2f2;
+  font-family:"mada";
+}
+
+/* Main container */
+#div2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Header bar */
+#div1 {
+  width: 600px;
+  height: 40px;
+  background-color: rgb(68, 102, 33);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 10px;
+  border-radius: 5px;
+}
+
+#div1 p {
+  margin: 0;
+  color: white;
+  font-weight: bold;
+}
+
+/* Add button */
+#fbtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+#fbtn img {
+  width: 23px;
+  height: 23px;
+}
+
+/* Task box */
+.task {
+  width: 600px;
+  height: 60px;
+  background-color: rgba(165, 65, 65, 1);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 15px;
+  border-radius: 5px;
+}
+
+/* Task when done */
+.task.done {
+  background-color: green;
+}
+
+.task.done span {
+  text-decoration: line-through;
+}
+
+/* Buttons inside task */
+.btns-box {
+  display: flex;
+  gap: 10px;
+}
+
+/* Action buttons */
+.btns-box button {
+  width: 32px;
+  height: 32px;
+  background-size: 70%;
+  background-position: center;
+  background-repeat: no-repeat;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+}
